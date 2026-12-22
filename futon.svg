@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="0 0 1248 1248" role="img" aria-labelledby="title desc">
+  <title id="title">布団から出られない絵文字</title>
+  <desc id="desc">白い布団にすっぽり包まれて、目を閉じてほほ笑む黄色い顔。布団にはピンクと水色のしま模様があり、左右に暖かさを表すオレンジ色の波線が浮かぶ。</desc>
+
+  <defs>
+    <!-- 光と影。すべての色はこのファイル内で定義する。 -->
+    <radialGradient id="shadow">
+      <stop stop-color="#49354b" stop-opacity=".43"/>
+      <stop offset=".7" stop-color="#71596b" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#886863" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amber" cx=".5" cy=".45" r=".56">
+      <stop stop-color="#ffe25c"/>
+      <stop offset=".6" stop-color="#ffbf17"/>
+      <stop offset="1" stop-color="#ff8500"/>
+    </radialGradient>
+    <radialGradient id="gold" cx=".5" cy=".5" r=".51" fx=".48" fy=".17">
+      <stop stop-color="#fffed0"/>
+      <stop offset=".29" stop-color="#fff577"/>
+      <stop offset=".59" stop-color="#ffd216"/>
+      <stop offset=".88" stop-color="#ffac00"/>
+      <stop offset="1" stop-color="#d97300"/>
+    </radialGradient>
+    <radialGradient id="face-shadow" cx=".5" cy=".5" r=".5">
+      <stop offset=".73" stop-color="#ed8a00" stop-opacity="0"/>
+      <stop offset=".81" stop-color="#eb8500" stop-opacity=".03"/>
+      <stop offset=".93" stop-color="#ac4a00" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#682500" stop-opacity=".62"/>
+    </radialGradient>
+    <linearGradient id="smile" x2="0" y2="1">
+      <stop stop-color="#3d1603"/>
+      <stop offset=".45" stop-color="#572301"/>
+      <stop offset="1" stop-color="#85400b"/>
+    </linearGradient>
+    <radialGradient id="blush">
+      <stop stop-color="#ff7e24" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#ff8c20" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lining" x2="0" y2="1">
+      <stop stop-color="#b1988d"/>
+      <stop offset="1" stop-color="#43323e"/>
+    </linearGradient>
+    <radialGradient id="hood" gradientUnits="userSpaceOnUse" cx="624" cy="562" r="386"
+                    gradientTransform="translate(0 -34) scale(1 1.06)">
+      <stop offset=".53" stop-color="#8f7c76"/>
+      <stop offset=".64" stop-color="#ac9482"/>
+      <stop offset=".73" stop-color="#dcd2d0"/>
+      <stop offset=".85" stop-color="#fdfbfe"/>
+      <stop offset=".94" stop-color="#f3f0f3"/>
+      <stop offset="1" stop-color="#d2cdd9"/>
+    </radialGradient>
+    <radialGradient id="puff" cx=".48" cy=".38" r=".61">
+      <stop stop-color="white"/>
+      <stop offset=".32" stop-color="#fff" stop-opacity=".97"/>
+      <stop offset=".78" stop-color="#fffdfd" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#fffdfb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crease">
+      <stop stop-color="#55405a" stop-opacity=".36"/>
+      <stop offset=".48" stop-color="#766175" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#947d91" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rim" cx=".55" cy=".38" r=".68">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#fffdfb"/>
+      <stop offset=".77" stop-color="#eeeaf0"/>
+      <stop offset="1" stop-color="#c0b9c6"/>
+    </radialGradient>
+    <linearGradient id="cotton" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="1089">
+      <stop stop-color="#eeeaf2"/>
+      <stop offset=".14" stop-color="#fffdff"/>
+      <stop offset=".56" stop-color="#faf9ff"/>
+      <stop offset=".74" stop-color="#f1f0f7"/>
+      <stop offset=".89" stop-color="#dad8e2"/>
+      <stop offset="1" stop-color="#b5afbc"/>
+    </linearGradient>
+    <linearGradient id="panels">
+      <stop stop-color="#6e6986" stop-opacity=".43"/>
+      <stop offset=".075" stop-color="#a198ac" stop-opacity="0"/>
+      <stop offset=".17" stop-color="white" stop-opacity=".46"/>
+      <stop offset=".325" stop-color="white" stop-opacity=".82"/>
+      <stop offset=".47" stop-color="white" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#766580" stop-opacity=".22"/>
+      <stop offset=".53" stop-color="white" stop-opacity="0"/>
+      <stop offset=".675" stop-color="white" stop-opacity=".82"/>
+      <stop offset=".83" stop-color="white" stop-opacity=".46"/>
+      <stop offset=".925" stop-color="#a198ac" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6e6986" stop-opacity=".43"/>
+    </linearGradient>
+    <linearGradient id="pink">
+      <stop stop-color="#dd649b"/>
+      <stop offset=".12" stop-color="#ffadd9"/>
+      <stop offset=".32" stop-color="#ffc8e8"/>
+      <stop offset=".485" stop-color="#ffacd5"/>
+      <stop offset=".5" stop-color="#ed83b9"/>
+      <stop offset=".515" stop-color="#ffacd5"/>
+      <stop offset=".68" stop-color="#ffc8e8"/>
+      <stop offset=".88" stop-color="#ffadd9"/>
+      <stop offset="1" stop-color="#dd649b"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#4886d6"/>
+      <stop offset=".12" stop-color="#91c2ff"/>
+      <stop offset=".32" stop-color="#b1d9ff"/>
+      <stop offset=".475" stop-color="#8abff9"/>
+      <stop offset=".5" stop-color="#75aceb"/>
+      <stop offset=".525" stop-color="#8abff9"/>
+      <stop offset=".68" stop-color="#b1d9ff"/>
+      <stop offset=".88" stop-color="#91c2ff"/>
+      <stop offset="1" stop-color="#4886d6"/>
+    </linearGradient>
+    <linearGradient id="hem" x2="0" y2="1">
+      <stop offset=".5" stop-color="#978fa1" stop-opacity="0"/>
+      <stop offset=".72" stop-color="#968b9c" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#756a7c" stop-opacity=".42"/>
+    </linearGradient>
+
+    <!-- 片側を定義し、反転して左右に配置する。 -->
+    <g id="warmth" fill="url(#amber)" stroke="#fc8906" stroke-width="4" stroke-linejoin="round">
+      <path d="M285 138 C221 168 212 221 252 256 C274 276 270 294 251 314
+               C226 341 241 373 263 383 Q276 390 270 372 C257 336 289 322 308 302
+               C336 272 325 240 296 217 C267 193 270 175 293 147 Q300 132 285 138Z"/>
+      <path d="M148 250 C98 286 82 341 136 373 C167 393 171 406 150 435
+               C122 470 135 497 163 511 Q178 516 171 500 C154 467 196 452 211 421
+               C229 384 211 355 177 334 C148 317 142 296 159 257 Q164 242 148 250Z"/>
+    </g>
+    <g id="expression">
+      <path d="M434 467 C455 433 502 410 538 418 C554 422 555 438 537 440
+               C494 444 473 458 445 482 C432 492 425 481 434 467Z"/>
+      <path d="M447 552 C465 493 545 483 573 542 C584 565 566 575 553 558
+               C526 525 492 530 463 566 C452 579 440 570 447 552Z"/>
+    </g>
+    <g id="features">
+      <use xlink:href="#expression"/>
+      <use xlink:href="#expression" transform="translate(1248 0) scale(-1 1)"/>
+      <path d="M548 616 C584 655 664 655 700 616 C714 604 729 619 715 637
+               C677 690 571 690 533 637 C519 619 534 604 548 616Z"/>
+    </g>
+
+    <!-- 頭を囲む布団の縁と、布のくぼみ -->
+    <path id="hood-shape" d="M129 765 Q125 680 196 596 Q198 540 232 514
+      Q232 436 294 389 Q328 290 436 234 Q534 142 624 189
+      Q714 142 812 234 Q920 290 954 389 Q1016 436 1016 514
+      Q1050 540 1052 596 Q1123 680 1119 765
+      L948 735 Q884 663 889 559 Q887 514 877 478
+      C854 466 831 400 814 379 C788 378 726 322 702 319
+      Q652 325 624 300 Q596 325 546 319 C522 322 460 378 434 379
+      C417 400 394 466 371 478 Q361 514 359 559 Q364 663 300 735Z"/>
+    <clipPath id="hood-clip"><use xlink:href="#hood-shape"/></clipPath>
+    <g id="hood-puffs">
+      <ellipse cx="309" cy="474" rx="102" ry="217" transform="rotate(19 309 474)" fill="url(#puff)" opacity=".62"/>
+      <ellipse cx="229" cy="677" rx="113" ry="172" transform="rotate(28 229 677)" fill="url(#puff)" opacity=".59"/>
+      <ellipse cx="524" cy="251" rx="115" ry="79" transform="rotate(-21 524 251)" fill="url(#puff)"/>
+      <ellipse cx="394" cy="326" rx="123" ry="78" transform="rotate(-38 394 326)" fill="url(#puff)"/>
+      <ellipse cx="323" cy="438" rx="93" ry="63" transform="rotate(-48 323 438)" fill="url(#puff)"/>
+      <ellipse cx="279" cy="546" rx="108" ry="83" transform="rotate(-45 279 546)" fill="url(#puff)"/>
+      <ellipse cx="236" cy="644" rx="127" ry="83" transform="rotate(-34 236 644)" fill="url(#puff)"/>
+      <g fill="url(#crease)">
+        <ellipse cx="536" cy="317" rx="78" ry="25" transform="rotate(33 536 317)"/>
+        <ellipse cx="430" cy="381" rx="65" ry="23" opacity=".75" transform="rotate(-4 430 381)"/>
+        <ellipse cx="371" cy="475" rx="75" ry="24" opacity=".62" transform="rotate(13 371 475)"/>
+        <ellipse cx="348" cy="627" rx="80" ry="30" transform="rotate(27 348 627)"/>
+        <ellipse cx="272" cy="694" rx="216" ry="53" transform="rotate(-23 272 694)"/>
+      </g>
+    </g>
+
+    <!-- 手前の掛け布団。左右のふくらみを中央で合わせる。 -->
+    <path id="duvet" d="M71 888 C57 806 140 735 207 711
+      C281 662 330 631 417 640 C501 647 576 702 624 713
+      C672 702 747 647 831 640 C918 631 967 662 1041 711
+      C1108 735 1191 806 1177 888
+      C1229 967 1211 1047 1156 1065 Q1129 1079 1048 1071
+      C993 1100 936 1074 890 1080 Q842 1089 806 1081 Q650 1102 624 1066
+      Q598 1102 442 1081 Q406 1089 358 1080 C312 1074 255 1100 200 1071
+      Q119 1079 92 1065 C37 1047 19 967 71 888Z"/>
+    <clipPath id="duvet-clip"><use xlink:href="#duvet"/></clipPath>
+    <path id="front" d="M32 939 C88 821 221 750 311 725
+      C391 672 533 719 624 771 C715 719 857 672 937 725
+      C1027 750 1160 821 1216 939 L1216 1125 H32Z"/>
+    <g id="folds" fill="url(#crease)">
+      <ellipse cx="243" cy="827" rx="26" ry="159" transform="rotate(34 243 827)" opacity=".68"/>
+      <ellipse cx="184" cy="974" rx="28" ry="115" transform="rotate(14 184 974)" opacity=".45"/>
+      <ellipse cx="306" cy="728" rx="20" ry="72" transform="rotate(33 306 728)" opacity=".62"/>
+      <ellipse cx="154" cy="801" rx="132" ry="28" transform="rotate(-35 154 801)" opacity=".54"/>
+      <ellipse cx="216" cy="1017" rx="71" ry="31" transform="rotate(-23 216 1017)" opacity=".36"/>
+      <ellipse cx="397" cy="1091" rx="23" ry="90" transform="rotate(-33 397 1091)" opacity=".3"/>
+    </g>
+  </defs>
+
+  <ellipse cx="624" cy="1073" rx="588" ry="57" fill="url(#shadow)"/>
+  <use xlink:href="#warmth"/>
+  <use xlink:href="#warmth" transform="translate(1248 10) scale(-1 .98)"/>
+
+  <path d="M216 773 Q246 281 624 238 Q1002 281 1032 773Z" fill="url(#lining)"/>
+  <g id="face">
+    <circle cx="624" cy="553" r="277" fill="url(#gold)"/>
+    <circle cx="624" cy="553" r="277" fill="url(#face-shadow)"/>
+    <ellipse cx="443" cy="596" rx="79" ry="48" fill="url(#blush)"/>
+    <ellipse cx="805" cy="596" rx="79" ry="48" fill="url(#blush)"/>
+    <use xlink:href="#features" transform="translate(0 5)" fill="#fff495" opacity=".74"/>
+    <use xlink:href="#features" fill="url(#smile)" stroke="#562100" stroke-width="2.5"/>
+  </g>
+
+  <use xlink:href="#hood-shape" fill="url(#hood)"/>
+  <path fill="none" stroke="#d7d1da" stroke-width="5"
+        d="M129 765 Q125 680 196 596 Q198 540 232 514
+           Q232 436 294 389 Q328 290 436 234 Q534 142 624 189
+           Q714 142 812 234 Q920 290 954 389 Q1016 436 1016 514
+           Q1050 540 1052 596 Q1123 680 1119 765"/>
+  <g clip-path="url(#hood-clip)">
+    <use xlink:href="#hood-puffs"/>
+    <use xlink:href="#hood-puffs" transform="translate(1248 0) scale(-1 1)"/>
+    <ellipse cx="624" cy="299" rx="27" ry="102" fill="url(#crease)" opacity=".57"/>
+    <ellipse cx="624" cy="183" rx="35" ry="54" fill="url(#crease)" opacity=".38"/>
+  </g>
+
+  <use xlink:href="#duvet" fill="url(#rim)" stroke="#d1cbd8" stroke-width="4" stroke-linejoin="round"/>
+  <g clip-path="url(#duvet-clip)">
+    <ellipse cx="624" cy="678" rx="520" ry="145" fill="url(#puff)"/>
+    <ellipse cx="370" cy="699" rx="291" ry="89" fill="url(#puff)"/>
+    <ellipse cx="878" cy="699" rx="291" ry="89" fill="url(#puff)"/>
+    <ellipse cx="194" cy="758" rx="142" ry="68" transform="rotate(-31 194 758)" fill="url(#puff)" opacity=".72"/>
+    <ellipse cx="1054" cy="758" rx="142" ry="68" transform="rotate(31 1054 758)" fill="url(#puff)" opacity=".72"/>
+    <ellipse cx="465" cy="744" rx="271" ry="55" transform="rotate(13 465 744)" fill="url(#crease)" opacity=".73"/>
+    <ellipse cx="783" cy="744" rx="271" ry="55" transform="rotate(-13 783 744)" fill="url(#crease)" opacity=".73"/>
+    <use xlink:href="#front" fill="url(#cotton)" stroke="#83778f" stroke-width="4" stroke-opacity=".14"/>
+    <use xlink:href="#front" fill="url(#panels)"/>
+
+    <!-- 布団の丸みに沿うピンクと水色の帯 -->
+    <path fill="url(#pink)" d="M46 912 Q120 804 271 770
+      C363 720 500 728 624 791 C748 728 885 720 977 770
+      Q1128 804 1202 912 L1220 944
+      Q1149 851 1007 824 C878 762 775 767 624 839
+      C473 767 370 762 241 824 Q99 851 28 944Z"/>
+    <path fill="url(#blue)" d="M20 988 Q62 909 209 883
+      C360 802 506 825 624 884 C742 825 888 802 1039 883
+      Q1186 909 1228 988 L1228 1056
+      Q1169 970 1061 947 C899 869 784 863 624 941
+      C464 863 349 869 187 947 Q79 970 20 1056Z"/>
+    <use xlink:href="#folds"/>
+    <use xlink:href="#folds" transform="translate(1248 0) scale(-1 1)"/>
+    <ellipse cx="402" cy="949" rx="215" ry="44" fill="url(#puff)" opacity=".4"/>
+    <ellipse cx="846" cy="949" rx="215" ry="44" fill="url(#puff)" opacity=".4"/>
+    <ellipse cx="624" cy="767" rx="23" ry="68" fill="url(#crease)" opacity=".38"/>
+    <ellipse cx="624" cy="927" rx="13" ry="133" fill="url(#crease)" opacity=".62"/>
+    <ellipse cx="624" cy="1066" rx="28" ry="60" fill="url(#crease)" opacity=".58"/>
+    <use xlink:href="#duvet" fill="url(#hem)"/>
+  </g>
+</svg>
